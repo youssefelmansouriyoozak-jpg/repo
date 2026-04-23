@@ -5,3 +5,4 @@ deployment:
     - /bin/cp server.js $DEPLOYPATH
     - /bin/cp package.json $DEPLOYPATH
     - /bin/cp -R public $DEPLOYPATH
+    - /bin/rm -rf $DEPLOYPATH/node_modules
