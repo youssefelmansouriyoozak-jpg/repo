@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/create-payment-intent/route": "/api/create-payment-intent",
+  "/api/place-order/route": "/api/place-order",
+  "/favicon.ico/route": "/favicon.ico",
+  "/cart/page": "/cart",
+  "/checkout/page": "/checkout",
+  "/accessoires/page": "/accessoires",
+  "/mode/page": "/mode",
+  "/best-sellers/page": "/best-sellers",
+  "/chaussures/page": "/chaussures",
+  "/page": "/",
+  "/bonnes-affaires/page": "/bonnes-affaires",
+  "/new-arrivals/page": "/new-arrivals",
+  "/product/[handle]/page": "/product/[handle]"
+}
